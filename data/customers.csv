@@ -1,0 +1,7 @@
+customer_id,region,segment
+1,Southeast,Enterprise
+2,Southeast,SMB
+3,Northwest,Enterprise
+4,Midwest,SMB
+5,Northwest,SMB
+6,Midwest,Enterprise

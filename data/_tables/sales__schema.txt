@@ -1,0 +1,14 @@
+TABLE: sales.csv
+ROWS: 6
+COLUMNS:
+  - region (dtype=object; sample=Southeast, Northwest, Midwest)
+  - quarter (dtype=object; sample=Q2, Q1)
+  - revenue (dtype=int64; sample=120000, 83000, 91000, 105000, 76000)
+VALUES[region]: {'Southeast': 2, 'Northwest': 2, 'Midwest': 2}
+VALUES[quarter]: {'Q2': 3, 'Q1': 3}
+VALUES[revenue]: {120000: 1, 83000: 1, 91000: 1, 105000: 1, 76000: 1, 82000: 1}
+HEAD(3):
+region,quarter,revenue
+Southeast,Q2,120000
+Northwest,Q2,83000
+Midwest,Q2,91000
